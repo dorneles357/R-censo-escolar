@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  r-arrow:
+    build: ./manifests
+    container_name: r_container
+    image: r-rocker:latest
+    stdin_open: true
+    tty: true
+    working_dir: /project
+    volumes:
+      - .:/project
+    environment:
+      - TZ=America/Sao_Paulo
